@@ -1,0 +1,44 @@
+/* Body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+/* Header styling */
+header {
+  background-color: #44CCDD;
+}
+
+/* Navigation styling */
+nav {
+  background-color: #333;
+}
+
+/* Main content styling */
+main {
+  background-color: #f4f4f4;
+  font-size: 18px;
+}
+
+/* Footer styling */
+footer {
+  background-color: #222;
+}
+
+/* List items styling */
+li {
+  display: inline-block;
+  width: 150px;
+}
+
+/* Heading styling */
+h1 {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #444;
+}
+
+/* Paragraph styling */
+p {
+  line-height: 1.6;
+}
